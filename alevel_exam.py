@@ -1,4 +1,4 @@
-import random
+import streamlit as st
 
 # ==============================
 # A-LEVEL EXAM QUIZ PROGRAM
